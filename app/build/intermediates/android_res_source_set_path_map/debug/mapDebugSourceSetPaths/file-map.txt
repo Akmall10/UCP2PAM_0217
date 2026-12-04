@@ -1,0 +1,8 @@
+com.example.ternakku.app-pngs-0 E:\SEMESTER5\PAM\UCP2 PAM\app\build\generated\res\pngs\debug
+com.example.ternakku.app-updated_navigation_xml-1 E:\SEMESTER5\PAM\UCP2 PAM\app\build\generated\updated_navigation_xml\debug
+com.example.ternakku.app-packageDebugResources-2 E:\SEMESTER5\PAM\UCP2 PAM\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.ternakku.app-packageDebugResources-3 E:\SEMESTER5\PAM\UCP2 PAM\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.ternakku.app-debug-4 E:\SEMESTER5\PAM\UCP2 PAM\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.ternakku.app-debug-5 E:\SEMESTER5\PAM\UCP2 PAM\app\src\debug\res
+com.example.ternakku.app-main-6 E:\SEMESTER5\PAM\UCP2 PAM\app\src\main\res
+gradleHome-0 C:\Users\lenovo\.gradle
