@@ -115,5 +115,28 @@ Base URL Emulator: `http://10.0.2.2:3000/api/v1`
 
 ## 📱 Screenshot Aplikasi
 
-### Halaman Login
+Berikut adalah dokumentasi tampilan antar-muka dari aplikasi **TernakKU**:
+
+### 1. Halaman Login
+Halaman untuk masuk ke dalam aplikasi menggunakan email dan password terdaftar.
 ![Halaman Login](screenshots/login.png)
+
+### 2. Halaman Register
+Halaman untuk mendaftarkan akun baru (Username, Email, Password).
+![Halaman Register](screenshots/register.png)
+
+### 3. Dashboard / Katalog Hewan
+Halaman utama yang menampilkan daftar seluruh hewan ternak beserta status dan harga terformat Rupiah.
+![Dashboard](screenshots/dashboard.png)
+
+### 4. Tambah Hewan
+Formulir untuk menambahkan data hewan baru ke dalam katalog peternakan.
+![Tambah Hewan](screenshots/add_hewan.png)
+
+### 5. Detail Hewan
+Halaman untuk melihat informasi lengkap dari data hewan yang dipilih, dilengkapi tombol edit dan hapus.
+![Detail Hewan](screenshots/detail_hewan.png)
+
+### 6. Edit Hewan
+Formulir untuk memperbarui atau mengedit informasi data hewan.
+![Edit Hewan](screenshots/edit_hewan.png)
