@@ -118,6 +118,8 @@ Base URL Emulator: `http://10.0.2.2:3000/api/v1`
 Berikut adalah dokumentasi tampilan antar-muka dari aplikasi **TernakKU**:
 
 ### 1. Halaman Register
+<img width="1917" height="1078" alt="Screenshot 2026-12-05 203658" src="https://github.com/user-attachments/assets/5ff0efc6-32a4-4ef0-ae82-53b2ff8e6095" />
+
 
 ### 2. Halaman Login
 Halaman untuk masuk ke dalam aplikasi menggunakan email dan password terdaftar.
