@@ -117,25 +117,27 @@ Base URL Emulator: `http://10.0.2.2:3000/api/v1`
 
 Berikut adalah dokumentasi tampilan antar-muka dari aplikasi **TernakKU**:
 
-### 1. Halaman Login
+### 1. Halaman Register
+
+### 2. Halaman Login
 Halaman untuk masuk ke dalam aplikasi menggunakan email dan password terdaftar.
 <img width="1917" height="1078" alt="Screenshot 2026-12-05 051746" src="https://github.com/user-attachments/assets/148400d0-78fe-4b8d-9216-3114d038f874" />
 
-### 2. Dashboard / Katalog Hewan
+### 3. Dashboard / Katalog Hewan
 Halaman utama yang menampilkan daftar seluruh hewan ternak beserta status dan harga terformat Rupiah.
 <img width="1867" height="1056" alt="Screenshot 2026-12-05 051824" src="https://github.com/user-attachments/assets/716a0097-b8f3-48af-8833-f520401898f2" />
 <img width="1917" height="1078" alt="Screenshot 2026-12-05 052000" src="https://github.com/user-attachments/assets/1fa0fdd8-cb82-4854-94af-9a35ff426f7a" />
 
-### 3. Tambah Hewan
+### 4. Tambah Hewan
 Formulir untuk menambahkan data hewan baru ke dalam katalog peternakan.
 <img width="1917" height="1078" alt="Screenshot 2026-12-05 051951" src="https://github.com/user-attachments/assets/1cbb5a92-ed68-4cab-93d1-bf8c8e7280d9" />
 
-### 4. Detail Hewan
+### 5. Detail Hewan
 <img width="1917" height="1078" alt="Screenshot 2026-12-05 052010" src="https://github.com/user-attachments/assets/be0584c3-06a8-458c-a8bf-3a1ea3de1f9d" />
 
-### 5. Edit Hewan
+### 6. Edit Hewan
 Formulir untuk memperbarui atau mengedit informasi data hewan.
 <img width="1917" height="1078" alt="Screenshot 2026-12-05 052026" src="https://github.com/user-attachments/assets/e33e349f-d4a5-4198-838d-ecc96215309c" />
 
-### 6. Hapus hewan
+### 7. Hapus hewan
 <img width="1917" height="1078" alt="Screenshot 2026-12-05 052449" src="https://github.com/user-attachments/assets/56461a41-0660-4472-afbb-50f0bfcecd0c" />
